@@ -1,0 +1,78 @@
+/* Postovia website. Colors and fonts match the app (celiac-scout/src/constants/theme.ts). */
+
+@font-face { font-family: 'Cormorant'; src: url('fonts/CormorantGaramond_300Light.ttf') format('truetype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Cormorant'; src: url('fonts/CormorantGaramond_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Cormorant'; src: url('fonts/CormorantGaramond_400Regular_Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Cormorant'; src: url('fonts/CormorantGaramond_500Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('fonts/Inter_400Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('fonts/Inter_600SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+
+:root {
+  --forest: #254C3A;
+  --sage: #A7BBAA;
+  --ivory: #F8F6F0;
+  --cream: #EFECE3;
+  --white: #FFFFFF;
+  --charcoal: #292D29;
+  --muted: #56635A;
+  --hairline: #DDD9CD;
+  --serif: 'Cormorant', Georgia, serif;
+  --sans: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ivory); color: var(--charcoal); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+a { color: var(--forest); }
+a:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; border-radius: 4px; }
+img { max-width: 100%; display: block; }
+
+/* Top bar (inner pages) */
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-bottom: 1px solid var(--hairline); }
+.topbar .wordmark { font-family: var(--serif); font-weight: 300; font-size: 30px; color: var(--forest); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+.topbar .wordmark svg { width: 20px; height: 20px; }
+.topbar nav a { font-size: 14px; color: var(--muted); text-decoration: none; margin-left: 18px; }
+.topbar nav a:hover, .topbar nav a[aria-current] { color: var(--forest); }
+
+/* Homepage hero: your ChatGPT dining-room photo */
+.hero { position: relative; min-height: 88vh; display: grid; place-items: center; text-align: center; color: var(--white);
+  background: linear-gradient(rgba(22, 30, 24, 0.46), rgba(22, 30, 24, 0.46)), url('images/hero.jpg') center / cover no-repeat; padding: 72px 24px; }
+.hero nav { position: absolute; top: 20px; right: 24px; }
+.hero nav a { color: var(--white); text-decoration: none; font-size: 14px; margin-left: 18px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.hero .leaf { width: 30px; height: 30px; margin: 0 auto 6px; }
+.hero h1.wordmark { font-family: var(--serif); font-weight: 300; font-size: clamp(64px, 12vw, 112px); line-height: 1; margin: 0; letter-spacing: 0.5px; text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+.hero .tagline { font-size: 13px; letter-spacing: 0.42em; font-weight: 600; margin: 18px 0 34px; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+.hero h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(34px, 5.4vw, 52px); line-height: 1.15; margin: 0; text-shadow: 0 2px 12px rgba(0,0,0,.55); }
+.hero .soon { font-family: var(--serif); font-style: italic; font-size: clamp(22px, 3vw, 28px); margin: 10px 0 0; text-shadow: 0 1px 10px rgba(0,0,0,.6); }
+
+/* Content */
+main { max-width: 720px; margin: 0 auto; padding: 64px 24px 72px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.3em; font-weight: 600; color: var(--muted); margin: 0 0 10px; text-transform: uppercase; }
+h2.title, main h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 6vw, 48px); line-height: 1.15; color: var(--forest); margin: 0 0 18px; }
+main h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; color: var(--forest); margin: 40px 0 10px; }
+.lead { font-size: 19px; }
+ul.points { list-style: none; padding: 0; margin: 28px 0; display: grid; gap: 12px; }
+ul.points li { background: var(--white); border: 1px solid var(--hairline); border-radius: 16px; padding: 16px 20px 16px 52px; position: relative; }
+ul.points li::before { content: ''; position: absolute; left: 20px; top: 21px; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--forest); background: var(--sage); }
+.quote { margin: 56px 0 0; padding: 32px 28px; background: var(--cream); border-radius: 24px; }
+.quote p { font-family: var(--serif); font-style: italic; font-size: 25px; line-height: 1.4; margin: 0 0 16px; color: var(--charcoal); }
+.quote cite { font-style: normal; font-size: 12px; letter-spacing: 0.22em; font-weight: 600; color: var(--muted); }
+.cta { margin-top: 48px; padding: 28px; border: 1px solid var(--hairline); border-radius: 24px; background: var(--white); text-align: center; }
+.cta p { margin: 0 0 16px; }
+.button { display: inline-block; background: var(--forest); color: var(--white); text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 28px; border-radius: 999px; }
+.button:hover { background: #1c3a2c; }
+.note { font-size: 14px; color: var(--muted); }
+
+/* Footer */
+footer { border-top: 1px solid var(--hairline); padding: 28px 24px 40px; text-align: center; font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); margin: 0 10px; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .topbar { padding: 14px 18px; }
+  .topbar nav a { margin-left: 12px; font-size: 13px; }
+  .hero nav { right: 16px; }
+  .hero .tagline { letter-spacing: 0.3em; font-size: 12px; }
+  main { padding: 44px 20px 56px; }
+  .quote p { font-size: 22px; }
+}
