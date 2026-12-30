@@ -63,6 +63,27 @@ ul.points li::before { content: ''; position: absolute; left: 20px; top: 21px; w
 .button:hover { background: #1c3a2c; }
 .note { font-size: 14px; color: var(--muted); }
 
+/* Waitlist form */
+form.waitlist { margin-top: 36px; padding: 28px; background: var(--white); border: 1px solid var(--hairline); border-radius: 24px; display: grid; gap: 20px; }
+.field { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+.field em, legend em { font-style: normal; font-weight: 400; color: var(--muted); }
+.field input { font: inherit; font-weight: 400; font-size: 17px; padding: 13px 16px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--ivory); color: var(--charcoal); }
+.field input:focus { outline: 2px solid var(--forest); outline-offset: 1px; }
+fieldset { border: 0; padding: 0; margin: 0; }
+legend { font-weight: 600; font-size: 15px; margin-bottom: 10px; padding: 0; }
+.pills { display: flex; flex-wrap: wrap; gap: 10px; }
+.pill { position: relative; cursor: pointer; }
+.pill input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pill span { display: inline-block; font-family: var(--serif); font-size: 18px; padding: 8px 16px; min-height: 44px; line-height: 26px; border: 1px solid var(--forest); border-radius: 999px; color: var(--forest); background: var(--white); }
+.pill input:checked + span { background: var(--sage); }
+.pill input:checked + span::before { content: '✓ '; }
+.pill input:focus-visible + span { outline: 2px solid var(--forest); outline-offset: 2px; }
+.trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+form.waitlist .button { border: 0; cursor: pointer; justify-self: start; font-family: var(--sans); }
+form.waitlist .note { margin: -8px 0 0; }
+.privacy-note { margin-top: 24px; padding: 20px 24px; background: var(--cream); border-radius: 18px; font-size: 15px; }
+.privacy-note p { margin: 0; }
+
 /* Footer */
 footer { border-top: 1px solid var(--hairline); padding: 28px 24px 40px; text-align: center; font-size: 14px; color: var(--muted); }
 footer a { color: var(--muted); margin: 0 10px; }
